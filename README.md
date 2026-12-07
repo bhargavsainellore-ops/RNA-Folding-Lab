@@ -110,6 +110,17 @@ Python-specific setup and usage information is documented in [README_RNA_PYTHON.
 
 An academic project exploring computational biology, RNA secondary structure prediction and interactive visualization.
 
+## 📸 Screenshots
+
+### Home Page
+![RNA Folding Lab Home](images/home.png)
+
+### 2D RNA Structure
+![RNA 2D Structure](images/structure-2d.png)
+
+### 3D RNA Visualization
+![RNA 3D Visualization](images/structure-3d.png)
+
 ---
 
 *Built with curiosity for computational biology and RNA research.*
